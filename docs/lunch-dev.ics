@@ -134,83 +134,83 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6dc84b6b-bcbc-519a-a1cb-9af45ab8562f
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270105T113000
 DTEND;TZID=America/Los_Angeles:20270105T123000
 SUMMARY:[DEV] Classic American Hamburger | Classic American Cheeseburger * | Hot Dog
-DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger * · Hot Dog\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger * · Hot Dog\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:649704fb-c68b-5aa4-9e83-57d6153990a0
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270106T113000
 DTEND;TZID=America/Los_Angeles:20270106T123000
 SUMMARY:[DEV] Rotini Tossed in Italian Meat Sauce | Cheese Quesadilla | Mexican Style Pinto Beans
-DESCRIPTION:Rotini Tossed in Italian Meat Sauce · Cheese Quesadilla · Mexican Style Pinto Beans\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Rotini Tossed in Italian Meat Sauce · Cheese Quesadilla · Mexican Style Pinto Beans\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:27c73ebe-9afe-5cbe-aa9a-e70b2d6ec41a
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270107T113000
 DTEND;TZID=America/Los_Angeles:20270107T123000
 SUMMARY:[DEV] Italian Sausage Pizza | Cheese Pizza | Classic Pepperoni Pizza | Side Salad
-DESCRIPTION:Italian Sausage Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Italian Sausage Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b6ba14e3-a612-547d-ad9a-c39f28a58aac
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270108T113000
 DTEND;TZID=America/Los_Angeles:20270108T123000
 SUMMARY:[DEV] BBQ Chicken Sandwich | French Fries | Macaroni and Cheese | Broccoli
-DESCRIPTION:BBQ Chicken Sandwich · French Fries · Macaroni and Cheese · Broccoli\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:BBQ Chicken Sandwich · French Fries · Macaroni and Cheese · Broccoli\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:b750ecc6-ab4a-5aca-917e-0f27bb0a07f6
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270111T113000
 DTEND;TZID=America/Los_Angeles:20270111T123000
 SUMMARY:[DEV] Classic Chicken Sandwich | Smile Potatoes | Baked Mozzarella Cheese Sticks | Marinara Sauce
-DESCRIPTION:Classic Chicken Sandwich · Smile Potatoes · Baked Mozzarella Cheese Sticks · Marinara Sauce\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Classic Chicken Sandwich · Smile Potatoes · Baked Mozzarella Cheese Sticks · Marinara Sauce\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:eccc5ff6-9d05-59a9-86b4-de5105258f72
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270112T113000
 DTEND;TZID=America/Los_Angeles:20270112T123000
 SUMMARY:[DEV] Classic American Hamburger | Classic American Cheeseburger * | Hot Dog
-DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger * · Hot Dog\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger * · Hot Dog\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6322190f-94a5-5357-b45f-8518c37451cb
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270113T113000
 DTEND;TZID=America/Los_Angeles:20270113T123000
 SUMMARY:[DEV] Lo Mein Noodles with Chicken | Italian Chicken Parm Sandwich
-DESCRIPTION:Lo Mein Noodles with Chicken · Italian Chicken Parm Sandwich\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Lo Mein Noodles with Chicken · Italian Chicken Parm Sandwich\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a922da5d-5109-5742-82b9-8ba637e2cfb6
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270114T113000
 DTEND;TZID=America/Los_Angeles:20270114T123000
 SUMMARY:[DEV] Mushroom Pizza | Cheese Pizza | Classic Pepperoni Pizza | Side Salad
-DESCRIPTION:Mushroom Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Mushroom Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a12b8ee2-bcc5-5c48-b791-2542233fd89b
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270115T113000
 DTEND;TZID=America/Los_Angeles:20270115T123000
 SUMMARY:[DEV] Chicken Tenders | French Fries | Mixed Vegetable Medley | Alfredo Chicken Pasta Alfredo
-DESCRIPTION:Chicken Tenders · French Fries · Mixed Vegetable Medley · Alfredo Chicken Pasta Alfredo\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Chicken Tenders · French Fries · Mixed Vegetable Medley · Alfredo Chicken Pasta Alfredo\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -224,83 +224,83 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:221200be-387c-5389-b428-7e48270bf9eb
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270119T113000
 DTEND;TZID=America/Los_Angeles:20270119T123000
 SUMMARY:[DEV] Classic American Hamburger | Classic American Cheeseburger *
-DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger *\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger *\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:a8c8dfe8-326b-5e1d-8f26-7a7925a0b293
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270120T113000
 DTEND;TZID=America/Los_Angeles:20270120T123000
 SUMMARY:[DEV] Chicken and Waffle | Chicken Meatball Sub
-DESCRIPTION:Chicken and Waffle · Chicken Meatball Sub\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Chicken and Waffle · Chicken Meatball Sub\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:85032865-e5b4-55a0-ae6c-12dc861bc536
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270121T113000
 DTEND;TZID=America/Los_Angeles:20270121T123000
 SUMMARY:[DEV] Hawaiian Pizza | Cheese Pizza | Classic Pepperoni Pizza | Side Salad
-DESCRIPTION:Hawaiian Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Hawaiian Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5be8c9a0-8c76-5880-898d-6258be81cb27
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270122T113000
 DTEND;TZID=America/Los_Angeles:20270122T123000
 SUMMARY:[DEV] Cheese Quesadilla | Mexican Style Pinto Beans | Spaghetti & Chicken Meatballs in Zesty Marinara
-DESCRIPTION:Cheese Quesadilla · Mexican Style Pinto Beans · Spaghetti & Chicken Meatballs in Zesty Marinara\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Cheese Quesadilla · Mexican Style Pinto Beans · Spaghetti & Chicken Meatballs in Zesty Marinara\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7aaa13a8-26d0-5a43-8a13-e70511f7cc31
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270125T113000
 DTEND;TZID=America/Los_Angeles:20270125T123000
 SUMMARY:[DEV] Beef Nachos | Classic Chicken Sandwich | Tater Tots
-DESCRIPTION:Beef Nachos · Classic Chicken Sandwich · Tater Tots\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Beef Nachos · Classic Chicken Sandwich · Tater Tots\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:69088c51-7b01-52e3-8895-73b4a90ec641
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270126T113000
 DTEND;TZID=America/Los_Angeles:20270126T123000
 SUMMARY:[DEV] Classic American Hamburger | Classic American Cheeseburger *
-DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger *\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Classic American Hamburger · Classic American Cheeseburger *\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1c1143de-ee73-59c1-83f8-0b3b365588bf
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270127T113000
 DTEND;TZID=America/Los_Angeles:20270127T123000
 SUMMARY:[DEV] Chicken Tenders | French Fries | Mixed Vegetable Medley | Alfredo Chicken Pasta Alfredo
-DESCRIPTION:Chicken Tenders · French Fries · Mixed Vegetable Medley · Alfredo Chicken Pasta Alfredo\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Chicken Tenders · French Fries · Mixed Vegetable Medley · Alfredo Chicken Pasta Alfredo\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:320fbc49-4123-509e-9e37-8e94ec4b4ccc
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270128T113000
 DTEND;TZID=America/Los_Angeles:20270128T123000
 SUMMARY:[DEV] Italian Sausage Pizza | Cheese Pizza | Classic Pepperoni Pizza | Side Salad
-DESCRIPTION:Italian Sausage Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Italian Sausage Pizza · Cheese Pizza · Classic Pepperoni Pizza · Side Salad\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:95cbf7c1-2bab-5e18-b2c8-49ae26f14a4b
-DTSTAMP:20261227T221428Z
+DTSTAMP:20261230T215614Z
 DTSTART;TZID=America/Los_Angeles:20270129T113000
 DTEND;TZID=America/Los_Angeles:20270129T123000
 SUMMARY:[DEV] Chicken Bacon Cheddar Melt | Chicken Meatball Sub | Smile Potatoes
-DESCRIPTION:Chicken Bacon Cheddar Melt · Chicken Meatball Sub · Smile Potatoes\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus follow the school's published calendar\; actual meals may vary. Confirm with your school.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
+DESCRIPTION:Chicken Bacon Cheddar Melt · Chicken Meatball Sub · Smile Potatoes\n\nFull published menu for January 2027 (milk\, fruit & anything not shown above):\nhttps://www.schoolnutritionandfitness.com/webmenus2/#/view?id=6b25795b7ee835054daca7b2&siteCode=24701\n\nMenus are pulled automatically from the district's published calendar and may contain mistakes. The cafeteria may also serve something different. For allergies\, check the school's menu above and confirm with the cafeteria.\n\nBrought to you by LunchLook — every subscription helps fund La Cañada schools. lunchlook.com
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
