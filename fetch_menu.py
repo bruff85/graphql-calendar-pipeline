@@ -477,8 +477,10 @@ def build_menu_description(items, day_date, menu_id=None):
                  f"(milk, fruit & anything not shown above):")
     parts.append(url)
     parts.append("")
-    parts.append("Menus follow the school's published calendar; "
-                 "actual meals may vary. Confirm with your school.")
+    parts.append("Menus are pulled automatically from the district's published "
+                 "calendar and may contain mistakes. The cafeteria may also serve "
+                 "something different. For allergies, check the school's menu above "
+                 "and confirm with the cafeteria.")
     parts.append("")
     parts.append(ATTRIBUTION)
     return ics_escape("\n".join(parts))
